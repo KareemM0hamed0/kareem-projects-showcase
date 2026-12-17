@@ -31,7 +31,8 @@ Arabic-first SaaS platforms and games, built and shipped in December 2026.
 - [rust-chat](https://github.com/KareemM0hamed0/rust-chat) — lightweight Rust chat app (tokio WebSocket + egui)
 - [legend-27-apk](https://github.com/KareemM0hamed0/legend-27-apk) — Arabic football quiz, offline Android edition, 2,700 questions
 - [kareem-fawzy-animated-portfolio](https://github.com/KareemM0hamed0/kareem-fawzy-animated-portfolio) — animated personal portfolio
-- millionaire-apk — Egyptian idle-clicker empire game, offline Android edition (upload pending)
+- [millionaire-apk](https://github.com/KareemM0hamed0/millionaire-apk) — Egyptian idle-clicker empire game, offline Android edition
+- [watermelon-runner](https://github.com/KareemM0hamed0/watermelon-runner) — Egyptian 3D endless runner (بطيخة رنر), live at https://watermelon-runner.vercel.app
 
 ## About
 
